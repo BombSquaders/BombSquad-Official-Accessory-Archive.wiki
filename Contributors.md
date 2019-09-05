@@ -1,4 +1,4 @@
-# Contributors
+# Following are the contributors of this repository:
 
 ## [MattZ45986](https://github.com/MattZ45986 )
 Repository's main idea, most needed help and support.
